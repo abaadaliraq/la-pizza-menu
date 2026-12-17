@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La Pizza | Menu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="stage">
+    <div class="frame">
+      <svg id="wheel" viewBox="30 -360 400 720" aria-hidden="true">
+        <defs><clipPath id="cut"><path id="sector"/></clipPath></defs>
+        <g id="rotor"></g>
+      </svg>
+      <img class="logo" src="img/logo.png" alt="La Pizza">
+      <button id="lang" type="button">العربية</button>
+      <div class="hub">
+        <button id="prev" class="arrow"><svg viewBox="0 0 24 24"><path d="M4 16l8-8 8 8"/></svg></button>
+        <span id="count" dir="ltr"></span>
+        <h1 aria-live="polite"></h1>
+        <button id="open" data-en="View menu" data-ar="عرض القائمة"></button>
+        <button id="next" class="arrow"><svg viewBox="0 0 24 24"><path d="M4 8l8 8 8-8"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <button id="close" data-en="‹  Categories" data-ar="الأقسام  ›"></button>
+    <div class="label" data-en="La Pizza  /  Menu" data-ar="لا بيتزا  /  القائمة"></div>
+    <h2></h2>
+    <div id="menu"></div>
+    <p class="note" data-en="Prices are in Iraqi dinars" data-ar="الأسعار بالدينار العراقي"></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
